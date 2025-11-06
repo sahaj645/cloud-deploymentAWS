@@ -15,7 +15,7 @@ export default function about() {
           </div>
           <div class="flex flex-wrap -m-4">
             <TeamCards name="Sahaj Gaur" post="Coordinator" data="Computer Science and Engineering" linkedin={"https://www.linkedin.com/in/sahaj-gaur/"} phone="1234567890" twitter={"https://twitter.com/sahajgaur"} github={"https://github.com/sahajgaur"} img={SahajPic} />
-            <TeamCards name="Akshat Sinha" post="Co-Coordinator" data="Computer Science and Engineering" linkedin={"https://www.linkedin.com/in/akshat-sinha/"} phone="9876543210" twitter={"https://twitter.com/akshat_sinha"} github={"https://github.com/akshat-sinha"} />
+            <TeamCards name="Eeshan Gupta" post="Co-Coordinator" data="Computer Science and Engineering" linkedin={"https://www.linkedin.com/in/akshat-sinha/"} phone="9876543210" twitter={"https://twitter.com/akshat_sinha"} github={"https://github.com/akshat-sinha"} />
           </div>
 
           {/* Removed Advising Committee section */}
